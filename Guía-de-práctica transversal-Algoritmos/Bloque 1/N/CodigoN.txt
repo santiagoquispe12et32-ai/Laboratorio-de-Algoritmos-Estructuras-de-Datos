@@ -1,0 +1,28 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Ingrese su edad: ");
+        int edad = int.Parse(Console.ReadLine());
+
+        if (edad >= 18)
+        {
+            Console.WriteLine("Puede votar y manejar");
+        }
+        else if (edad >= 17)
+        {
+            Console.WriteLine("Puede manejar");
+        }
+        else if (edad >= 16)
+        {
+            Console.WriteLine("Puede votar");
+        }
+        else
+        {
+            Console.WriteLine("No puede ninguna");
+        }
+    }
+}
+

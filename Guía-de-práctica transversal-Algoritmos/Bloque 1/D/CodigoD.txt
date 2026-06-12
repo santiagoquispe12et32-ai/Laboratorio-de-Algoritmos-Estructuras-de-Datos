@@ -1,0 +1,26 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        string contraseña = "1234";
+        int intentos = 0;
+
+        while (intentos < 5)
+        {
+            Console.Write("Ingrese la contraseña: ");
+            string ingreso = Console.ReadLine();
+
+            if (ingreso == contraseña)
+            {
+                Console.WriteLine("Contraseña correcta");
+                return;
+            }
+
+            intentos++;
+        }
+
+        Console.WriteLine("Se acabaron los intentos");
+    }
+}

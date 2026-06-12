@@ -1,0 +1,24 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int turno = 1;
+        string nombre;
+
+        do
+        {
+            Console.Write("Nombre (fin para terminar): ");
+            nombre = Console.ReadLine();
+
+            if (nombre.ToLower() != "fin")
+            {
+                Console.WriteLine("Turno " + turno + ": " + nombre);
+                turno++;
+            }
+
+        } while (nombre.ToLower() != "fin");
+    }
+}
+

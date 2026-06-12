@@ -1,0 +1,16 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Ingrese un número: ");
+        string numero = Console.ReadLine();
+
+        foreach (char digito in numero)
+        {
+            Console.WriteLine(digito);
+        }
+    }
+}
+

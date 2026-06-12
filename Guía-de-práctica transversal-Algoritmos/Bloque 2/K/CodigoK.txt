@@ -1,0 +1,29 @@
+using System;
+using System.Collections.Generic;
+
+class Program
+{
+    static void Main()
+    {
+        List<string> nombres = new List<string>();
+        string nombre;
+        bool repetido = false;
+
+        while (!repetido)
+        {
+            Console.Write("Ingrese un nombre: ");
+            nombre = Console.ReadLine();
+
+            if (nombres.Contains(nombre))
+            {
+                repetido = true;
+            }
+            else
+            {
+                nombres.Add(nombre);
+            }
+        }
+
+        Console.WriteLine("Se ingresaron " + nombres.Count + " nombres antes del duplicado.");
+    }
+}

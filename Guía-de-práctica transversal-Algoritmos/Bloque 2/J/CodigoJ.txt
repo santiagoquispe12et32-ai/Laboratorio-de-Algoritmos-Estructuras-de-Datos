@@ -1,0 +1,29 @@
+using System;
+using System.Collections.Generic;
+
+class Program
+{
+    static void Main()
+    {
+        List<string> nombres = new List<string>();
+        string nombre;
+
+        do
+        {
+            Console.Write("Nombre: ");
+            nombre = Console.ReadLine();
+
+            if (nombre.ToLower() != "fin")
+            {
+                nombres.Add(nombre);
+            }
+
+        } while (nombre.ToLower() != "fin");
+
+        foreach (string n in nombres)
+        {
+            Console.WriteLine("Hola " + n);
+        }
+    }
+}
+

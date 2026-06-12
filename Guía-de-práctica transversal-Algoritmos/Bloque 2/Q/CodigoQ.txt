@@ -1,0 +1,41 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int usuario = 0;
+        int computadora = 0;
+
+        Random random = new Random();
+
+        for (int ronda = 1; ronda <= 3; ronda++)
+        {
+            Console.WriteLine("1-Piedra");
+            Console.WriteLine("2-Papel");
+            Console.WriteLine("3-Tijera");
+
+            int jugador = int.Parse(Console.ReadLine());
+            int pc = random.Next(1, 4);
+
+            if ((jugador == 1 && pc == 3) ||
+                (jugador == 2 && pc == 1) ||
+                (jugador == 3 && pc == 2))
+            {
+                usuario++;
+            }
+            else if (jugador != pc)
+            {
+                computadora++;
+            }
+        }
+
+        if (usuario > computadora)
+            Console.WriteLine("Ganaste");
+        else if (computadora > usuario)
+            Console.WriteLine("Ganó la computadora");
+        else
+            Console.WriteLine("Empate");
+    }
+}
+

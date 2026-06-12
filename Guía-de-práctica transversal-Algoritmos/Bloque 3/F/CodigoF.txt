@@ -1,0 +1,17 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Palabra: ");
+        string palabra = Console.ReadLine().ToUpper();
+
+        foreach (char c in palabra)
+        {
+            if (char.IsLetter(c))
+            {
+                Console.Write((c - 'A' + 1) + " ");
+            }
+        }
+    }

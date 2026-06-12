@@ -1,0 +1,22 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        double total = 0;
+        int productos = 0;
+
+        while (total <= 1000)
+        {
+            Console.Write("Ingrese un precio: ");
+            double precio = double.Parse(Console.ReadLine());
+
+            total += precio;
+            productos++;
+        }
+
+        Console.WriteLine("Productos cargados: " + productos);
+    }
+}
+

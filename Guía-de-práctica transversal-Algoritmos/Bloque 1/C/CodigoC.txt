@@ -1,0 +1,13 @@
+
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Ingrese una palabra: ");
+        string palabra = Console.ReadLine();
+
+        Console.WriteLine("Cantidad de letras: " + palabra.Length);
+    }
+}

@@ -1,0 +1,26 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Random random = new Random();
+        int secreto = random.Next(1, 11);
+        int numero;
+
+        do
+        {
+            Console.Write("Ingrese un número del 1 al 10: ");
+            numero = int.Parse(Console.ReadLine());
+
+            if (numero < secreto)
+                Console.WriteLine("Más grande");
+            else if (numero > secreto)
+                Console.WriteLine("Más chico");
+
+        } while (numero != secreto);
+
+        Console.WriteLine("¡Correcto!");
+    }
+}
+

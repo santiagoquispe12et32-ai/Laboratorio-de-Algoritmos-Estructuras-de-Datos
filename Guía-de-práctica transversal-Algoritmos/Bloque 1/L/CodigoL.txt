@@ -1,0 +1,17 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        int acumulado = 0;
+
+        while (acumulado <= 100)
+        {
+            Console.Write("Ingrese un número: ");
+            acumulado += int.Parse(Console.ReadLine());
+        }
+
+        Console.WriteLine("Total acumulado: " + acumulado);
+    }
+}

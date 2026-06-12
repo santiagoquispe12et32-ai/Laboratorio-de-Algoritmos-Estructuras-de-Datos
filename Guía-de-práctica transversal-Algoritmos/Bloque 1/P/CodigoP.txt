@@ -1,0 +1,22 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        string contraseña1;
+        string contraseña2;
+
+        do
+        {
+            Console.Write("Ingrese una contraseña: ");
+            contraseña1 = Console.ReadLine();
+
+            Console.Write("Repita la contraseña: ");
+            contraseña2 = Console.ReadLine();
+
+        } while (contraseña1 != contraseña2);
+
+        Console.WriteLine("Acceso permitido");
+    }
+}

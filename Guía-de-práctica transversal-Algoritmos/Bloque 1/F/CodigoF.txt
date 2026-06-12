@@ -1,0 +1,15 @@
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("Ingrese su nombre: ");
+        string nombre = Console.ReadLine();
+
+        nombre = char.ToUpper(nombre[0]) + nombre.Substring(1).ToLower();
+
+        Console.WriteLine("Hola " + nombre);
+    }
+}
+
